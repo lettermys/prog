@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libras Atende - Sistema com Login</title>
+  <!-- Liga o arquivo de estilos CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPO DO SITE -->
+  <header class="topo-site">
+    <div class="logo">Libras<span>Atende</span></div>
+    <!-- Bloco que mostra quem está logado (fica oculto na tela de login) -->
+    <div id="info-usuario" class="escondido">
+      <span id="texto-usuario-logado"></span>
+      <button id="btn-logout" class="btn-pequeno">Sair</button>
+    </div>
+  </header>
+
+  <main class="container-principal">
+
+    <!-- TELA 1: LOGIN SIMULADO -->
+    <section id="tela-login" class="cartao-bloco">
+      <h2>Acesso ao Sistema</h2>
+      <p>Selecione seu perfil e informe seu nome para entrar:</p>
+      
+      <div class="grupo-campo">
+        <label for="tipo-perfil">Perfil de Acesso:</label>
+        <select id="tipo-perfil">
+          <option value="surdo">Pessoa Surda (Cliente)</option>
+          <option value="interprete">Intérprete</option>
+        </select>
+      </div>
+
+      <div class="grupo-campo">
+        <label for="login-nome">Nome do Usuário:</label>
+        <input type="text" id="login-nome" placeholder="Digite seu nome">
+      </div>
+
+      <button id="btn-login">Entrar no Sistema</button>
+    </section>
+
+
+    <!-- TELA 2: PAINEL DA PESSOA SURDA (CLIENTE) -->
+    <section id="painel-surdo" class="escondido cartao-bloco">
+      <h2>Solicitar Contratação de Intérprete</h2>
+      
+      <div class="grupo-campo">
+        <label for="area">Área de Atuação:</label>
+        <select id="area"></select>
+      </div>
+
+      <div class="grupo-campo">
+        <label for="interprete">Intérprete Disponível:</label>
+        <select id="interprete"></select>
+      </div>
+
+      <div class="grupo-campo">
+        <label for="telefone">Telefone para Contato:</label>
+        <input type="text" id="telefone" placeholder="(00) 00000-0000">
+      </div>
+
+      <div class="grupo-campo">
+        <label for="data">Data do Atendimento:</label>
+        <input type="date" id="data">
+      </div>
+
+      <div class="grupo-campo">
+        <label for="horario">Horário:</label>
+        <input type="time" id="horario">
+      </div>
+
+      <button id="btn-solicitar">Enviar Solicitação</button>
+      
+      <!-- Div para feedback visual -->
+      <div id="resultado-surdo"></div>
+    </section>
+
+
+    <!-- TELA 3: PAINEL DO INTÉRPRETE -->
+    <section id="painel-interprete" class="escondido cartao-bloco">
+      <h2>Painel de Solicitações</h2>
+      <p>Gerencie os chamados direcionados a você:</p>
+      
+      <div id="lista-solicitacoes">
+        <!-- Preenchido dinamicamente via JavaScript -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- WIDGET VLIBRAS PARA ACESSIBILIDADE -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <!-- Liga o arquivo JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

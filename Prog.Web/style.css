@@ -1,0 +1,181 @@
+/* RESET E ESTILO GLOBAL */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+/* TOPO DO SITE (Cor atualizada para #105963) */
+.topo-site {
+  background-color: #105963;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.logo span {
+  /* Detalhe do logo com tom complementar ajustado */
+  color: #8ed2dc;
+}
+
+/* CONTAINER PRINCIPAL E BLOCOS DE TELA */
+.container-principal {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.cartao-bloco {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #e5e7eb;
+}
+
+.cartao-bloco h2 {
+  /* Título atualizado para #105963 */
+  color: #105963;
+  margin-top: 0;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+/* FORMULÁRIOS E CAMPOS */
+.grupo-campo {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #374151;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  /* Foco atualizado para #105963 */
+  border-color: #105963;
+  outline: none;
+}
+
+/* BOTÕES (Cor padrão atualizada para #105963) */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #105963;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0c434b;
+}
+
+.btn-pequeno {
+  width: auto;
+  padding: 5px 12px;
+  margin-top: 0;
+  /* Botão de sair utilizando a cor #ffefc7 com texto escuro para contraste */
+  background-color: #ffefc7;
+  color: #105963;
+  font-size: 0.8rem;
+  border: 1px solid #e2cf9f;
+}
+
+.btn-pequeno:hover {
+  background-color: #f3e2b8;
+}
+
+/* UTILITÁRIO PARA OCULTAR ELEMENTOS */
+.escondido {
+  display: none !important;
+}
+
+/* HEADER INFO DO USUÁRIO LOGADO */
+#info-usuario {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 0.9rem;
+}
+
+/* CARDS DE SOLICITAÇÃO NO PAINEL DO INTÉRPRETE */
+.card-solicitacao {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.botoes-acao {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.botoes-acao button {
+  margin-top: 0;
+  padding: 6px;
+  font-size: 0.8rem;
+}
+
+.btn-aceitar { background-color: #059669; }
+.btn-aceitar:hover { background-color: #047857; }
+
+.btn-recusar { 
+  /* Botão de recusar atualizado para #ffefc7 com texto escuro para legibilidade */
+  background-color: #ffefc7; 
+  color: #993333; 
+  border: 1px solid #e2cf9f;
+}
+.btn-recusar:hover { background-color: #f3e2b8; }
+
+/* FEEDBACK VISUAL */
+#resultado-surdo {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Alerta de erro substituído/atualizado para usar a cor #ffefc7 */
+.erro { 
+  background-color: #ffefc7; 
+  color: #7a5c00; 
+  border: 1px solid #e2cf9f;
+}
+
+.sucesso { 
+  background-color: #d1fae5; 
+  color: #065f46; 
+}
